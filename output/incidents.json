@@ -1,0 +1,62 @@
+[
+  {
+    "incident_id": "INC-001",
+    "source_ip": "198.51.100.77",
+    "related_alert_ids": "SSH-002;PROC-002",
+    "alert_types": "Successful Login After Failures;Reverse Shell Indicator",
+    "highest_severity": "Critical",
+    "max_risk_score": 100,
+    "mitre_tactics": "Credential Access;Execution",
+    "mitre_techniques": "Brute Force;Unix Shell",
+    "incident_summary": "Credential access followed by execution behavior from the same source IP",
+    "recommended_action": "Validate devops login and isolate host if unauthorized"
+  },
+  {
+    "incident_id": "INC-002",
+    "source_ip": "192.0.2.99",
+    "related_alert_ids": "WEB-001",
+    "alert_types": "Combined Web Recon and Sensitive Path Probing",
+    "highest_severity": "Critical",
+    "max_risk_score": 97,
+    "mitre_tactics": "Reconnaissance",
+    "mitre_techniques": "Active Scanning",
+    "incident_summary": "Web reconnaissance and sensitive path probing from the same source IP",
+    "recommended_action": "Review web server exposure and block source if unauthorized"
+  },
+  {
+    "incident_id": "INC-003",
+    "source_ip": "203.0.113.10",
+    "related_alert_ids": "SSH-001",
+    "alert_types": "SSH Brute Force",
+    "highest_severity": "High",
+    "max_risk_score": 85,
+    "mitre_tactics": "Credential Access",
+    "mitre_techniques": "Brute Force",
+    "incident_summary": "High-volume SSH brute force from one source IP",
+    "recommended_action": "Rate-limit SSH and verify authentication controls"
+  },
+  {
+    "incident_id": "INC-004",
+    "source_ip": "203.0.113.55",
+    "related_alert_ids": "SSH-004",
+    "alert_types": "Multiple Username Targeting",
+    "highest_severity": "High",
+    "max_risk_score": 78,
+    "mitre_tactics": "Credential Access",
+    "mitre_techniques": "Brute Force",
+    "incident_summary": "Username enumeration over SSH from one source IP",
+    "recommended_action": "Review account lockout and monitor for follow-on login attempts"
+  },
+  {
+    "incident_id": "INC-005",
+    "source_ip": "10.0.0.20",
+    "related_alert_ids": "SSH-005;PROC-001",
+    "alert_types": "Low Severity SSH Noise;Suspicious Command Execution",
+    "highest_severity": "High",
+    "max_risk_score": 74,
+    "mitre_tactics": "Credential Access;Execution",
+    "mitre_techniques": "Brute Force;Command and Scripting Interpreter",
+    "incident_summary": "Internal source had SSH noise and suspicious command execution",
+    "recommended_action": "Confirm administrative activity with system owner"
+  }
+]

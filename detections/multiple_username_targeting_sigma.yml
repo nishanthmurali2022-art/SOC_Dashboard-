@@ -1,0 +1,19 @@
+title: Multiple Username Targeting Over SSH
+id: e76988c3-c6b2-459b-bb84-multi-user-targeting
+status: test
+description: Detects one source IP attempting many different SSH usernames.
+logsource:
+  product: linux
+  service: sshd
+detection:
+  selection:
+    message|contains: 'Failed password'
+  condition: selection
+  timeframe: 10m
+fields:
+  - source_ip
+  - user
+level: high
+tags:
+  - attack.credential_access
+  - attack.t1110

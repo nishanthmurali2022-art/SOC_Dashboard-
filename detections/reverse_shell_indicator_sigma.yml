@@ -1,0 +1,21 @@
+title: Reverse Shell Indicator
+id: 256b38d0-6c20-4c04-8e38-reverse-shell
+status: test
+description: Detects command lines with common reverse shell indicators.
+logsource:
+  category: process_creation
+detection:
+  selection:
+    command_line|contains:
+      - '/dev/tcp/'
+      - 'nc -e'
+      - 'bash -i'
+  condition: selection
+fields:
+  - host
+  - user
+  - command_line
+level: critical
+tags:
+  - attack.execution
+  - attack.t1059.004

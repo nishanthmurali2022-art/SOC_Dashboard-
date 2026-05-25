@@ -1,0 +1,3 @@
+alert_id,status,false_positive_reason,analyst_notes,updated_at
+SSH-001,False Positive,Admin testing,"ignore,this is a false positive",2026-05-23 13:30:03
+SSH-002,False Positive,Expected automation,Id under investigation!,2026-05-23 17:42:52

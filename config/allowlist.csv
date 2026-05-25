@@ -1,0 +1,6 @@
+field,value,reason
+source_ip,192.168.1.25,Internal admin workstation
+source_ip,10.0.0.15,Known internal scanner
+source_ip,10.0.0.20,Known internal scanner
+username,backup,Expected backup automation
+alert_type,Low Severity Web Noise,Expected low severity web noise

@@ -1,0 +1,20 @@
+title: SSH Brute Force
+id: 1d7bf135-7832-4d88-9c2b-ssh-bruteforce
+status: test
+description: Detects repeated SSH failed password attempts from one source IP.
+logsource:
+  product: linux
+  service: sshd
+detection:
+  selection:
+    message|contains: 'Failed password'
+  condition: selection
+  timeframe: 5m
+fields:
+  - source_ip
+  - user
+  - host
+level: high
+tags:
+  - attack.credential_access
+  - attack.t1110

@@ -1,0 +1,24 @@
+title: Privileged User Targeting Over SSH
+id: 5f622317-7475-4a78-b6e2-privileged-users
+status: test
+description: Detects SSH failures against privileged or service-style usernames.
+logsource:
+  product: linux
+  service: sshd
+detection:
+  selection:
+    message|contains:
+      - 'root'
+      - 'admin'
+      - 'administrator'
+      - 'oracle'
+      - 'backup'
+      - 'service'
+  condition: selection
+fields:
+  - source_ip
+  - user
+level: high
+tags:
+  - attack.credential_access
+  - attack.t1110

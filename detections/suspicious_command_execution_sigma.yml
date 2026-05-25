@@ -1,0 +1,22 @@
+title: Suspicious Command Execution
+id: 99161ed8-0166-49de-998d-suspicious-command
+status: test
+description: Detects command execution patterns that may indicate shell abuse.
+logsource:
+  category: process_creation
+detection:
+  selection:
+    command_line|contains:
+      - 'python -c'
+      - 'bash -c'
+      - 'sh -c'
+      - 'nc '
+  condition: selection
+fields:
+  - host
+  - user
+  - command_line
+level: high
+tags:
+  - attack.execution
+  - attack.t1059

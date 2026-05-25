@@ -1,0 +1,32 @@
+timestamp,source_type,source_id,severity,notification_type,webhook_configured,status,response_code,response_text
+2026-05-23 11:25:33,Alert,SSH-001,High,SOC Alert,False,Mocked,,Mock notification saved locally. No external webhook call was made.
+2026-05-23 11:26:11,Incident,INC-003,High,SOC Incident,False,Mocked,,Mock notification saved locally. No external webhook call was made.
+2026-05-23 12:02:06,Alert,SSH-001,High,SOC Alert,True,Mocked,,Mock notification saved locally. No external webhook call was made.
+2026-05-23 12:06:12,Incident,INC-005,High,SOC Incident,True,Sent,200.0,"{""attempt"":""019e55cc-efc0-d014-799c-a604228a38b3"",""id"":""019e55cc-efc0-d014-799c-a604228a38b3"",""request_id"":""019e55cc-efc0-d014-799c-a604228a38b3"",""status"":""success""}
+"
+2026-05-23 12:11:34,Incident,INC-005,High,SOC Incident,True,Sent,200.0,"{""attempt"":""019e55d1-dc71-a2ec-6285-0af32f038137"",""id"":""019e55d1-dc71-a2ec-6285-0af32f038137"",""request_id"":""019e55d1-dc71-a2ec-6285-0af32f038137"",""status"":""success""}
+"
+2026-05-23 12:16:09,Incident,INC-005,High,SOC Incident,True,Sent,200.0,"{""attempt"":""019e55d6-0f26-8174-6adb-a3b6334bd5ae"",""id"":""019e55d6-0f26-8174-6adb-a3b6334bd5ae"",""request_id"":""019e55d6-0f26-8174-6adb-a3b6334bd5ae"",""status"":""success""}
+"
+2026-05-23 12:38:36,Alert,PROC-001,High,SOC Alert,True,Sent,200.0,"{""attempt"":""019e55ea-9d3a-85f9-f1d0-4ccb4277bd5b"",""id"":""019e55ea-9d3a-85f9-f1d0-4ccb4277bd5b"",""request_id"":""019e55ea-9d3a-85f9-f1d0-4ccb4277bd5b"",""status"":""success""}
+"
+2026-05-23 13:26:55,Alert,SSH-001,High,SOC Alert,True,Sent,200.0,"{""attempt"":""019e5616-d629-a9a8-2b43-b8f319cdff88"",""id"":""019e5616-d629-a9a8-2b43-b8f319cdff88"",""request_id"":""019e5616-d629-a9a8-2b43-b8f319cdff88"",""status"":""success""}
+"
+2026-05-23 14:00:27,Alert,SSH-004,High,SOC Alert,True,Sent,200.0,"{""attempt"":""019e5635-8a6e-351b-7815-f21bb59a0151"",""id"":""019e5635-8a6e-351b-7815-f21bb59a0151"",""request_id"":""019e5635-8a6e-351b-7815-f21bb59a0151"",""status"":""success""}
+"
+2026-05-23 17:47:54,Alert,WEB-003,High,SOC Alert,True,Sent,200.0,"{""attempt"":""019e5705-c62a-b391-0bd4-1e8167ddcf3f"",""id"":""019e5705-c62a-b391-0bd4-1e8167ddcf3f"",""request_id"":""019e5705-c62a-b391-0bd4-1e8167ddcf3f"",""status"":""success""}
+"
+2026-05-23 18:25:52,Alert,SSH-001,High,SOC Alert,True,Sent,200.0,"{""attempt"":""019e5728-89d4-215d-dd3f-8e20f9384894"",""id"":""019e5728-89d4-215d-dd3f-8e20f9384894"",""request_id"":""019e5728-89d4-215d-dd3f-8e20f9384894"",""status"":""success""}
+"
+2026-05-23 18:38:35,Incident,INC-004,High,SOC Incident,True,Sent,200.0,"{""attempt"":""019e5734-2df9-bafc-6e7c-4b92e8fee10c"",""id"":""019e5734-2df9-bafc-6e7c-4b92e8fee10c"",""request_id"":""019e5734-2df9-bafc-6e7c-4b92e8fee10c"",""status"":""success""}
+"
+2026-05-23 23:59:00,Alert,SSH-001,High,SOC Alert,True,Sent,200.0,"{""attempt"":""019e5859-888e-8266-0779-ed955a6cdbda"",""id"":""019e5859-888e-8266-0779-ed955a6cdbda"",""request_id"":""019e5859-888e-8266-0779-ed955a6cdbda"",""status"":""success""}
+"
+2026-05-23 23:59:28,Alert,SSH-001,High,SOC Alert,True,Sent,200.0,"{""attempt"":""019e5859-f377-8f04-5f14-268fc382785d"",""id"":""019e5859-f377-8f04-5f14-268fc382785d"",""request_id"":""019e5859-f377-8f04-5f14-268fc382785d"",""status"":""success""}
+"
+2026-05-23 23:59:52,Alert,WEB-001,Critical,SOC Alert,True,Sent,200.0,"{""attempt"":""019e585a-54a4-274c-ae31-b358f19289e8"",""id"":""019e585a-54a4-274c-ae31-b358f19289e8"",""request_id"":""019e585a-54a4-274c-ae31-b358f19289e8"",""status"":""success""}
+"
+2026-05-24 11:20:42,Incident,INC-005,High,SOC Incident,True,Sent,200.0,"{""attempt"":""019e5ac9-a30b-3181-c3af-8ac3f54db348"",""id"":""019e5ac9-a30b-3181-c3af-8ac3f54db348"",""request_id"":""019e5ac9-a30b-3181-c3af-8ac3f54db348"",""status"":""success""}
+"
+2026-05-24 11:21:20,Incident,INC-005,High,SOC Incident,True,Sent,200,"{""attempt"":""019e5aca-3719-27ec-db84-105b1d79c7c7"",""id"":""019e5aca-3719-27ec-db84-105b1d79c7c7"",""request_id"":""019e5aca-3719-27ec-db84-105b1d79c7c7"",""status"":""success""}
+"

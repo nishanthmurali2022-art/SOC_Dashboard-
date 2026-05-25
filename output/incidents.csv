@@ -1,0 +1,6 @@
+incident_id,source_ip,related_alert_ids,alert_types,highest_severity,max_risk_score,mitre_tactics,mitre_techniques,incident_summary,recommended_action
+INC-001,198.51.100.77,SSH-002;PROC-002,Successful Login After Failures;Reverse Shell Indicator,Critical,100,Credential Access;Execution,Brute Force;Unix Shell,Credential access followed by execution behavior from the same source IP,Validate devops login and isolate host if unauthorized
+INC-002,192.0.2.99,WEB-001,Combined Web Recon and Sensitive Path Probing,Critical,97,Reconnaissance,Active Scanning,Web reconnaissance and sensitive path probing from the same source IP,Review web server exposure and block source if unauthorized
+INC-003,203.0.113.10,SSH-001,SSH Brute Force,High,85,Credential Access,Brute Force,High-volume SSH brute force from one source IP,Rate-limit SSH and verify authentication controls
+INC-004,203.0.113.55,SSH-004,Multiple Username Targeting,High,78,Credential Access,Brute Force,Username enumeration over SSH from one source IP,Review account lockout and monitor for follow-on login attempts
+INC-005,10.0.0.20,SSH-005;PROC-001,Low Severity SSH Noise;Suspicious Command Execution,High,74,Credential Access;Execution,Brute Force;Command and Scripting Interpreter,Internal source had SSH noise and suspicious command execution,Confirm administrative activity with system owner

@@ -1,0 +1,12 @@
+source_ip,failed_attempts,targeted_users,severity,accepted_login_observed,detection_type
+203.0.113.10,16,admin;root;test;guest;oracle,High,false,SSH Brute Force
+198.51.100.77,6,devops,Critical,true,Successful Login After Failures
+192.0.2.44,12,root;admin;administrator;oracle;backup;service,High,false,Privileged User Targeting
+203.0.113.55,12,admin;root;test;guest;support;oracle;postgres;jenkins,High,false,Multiple Username Targeting
+10.0.0.20,2,temp;deploy,Low,false,Low Severity Noise
+192.168.1.50,2,printer;training,Low,false,Low Severity Noise
+198.51.100.18,2,demo;ftp,Low,false,Low Severity Noise
+203.0.113.88,2,student;reports,Low,false,Low Severity Noise
+192.0.2.90,2,temp,Low,false,Low Severity Noise
+198.51.100.44,2,qa;noc,Low,false,Low Severity Noise
+203.0.113.91,2,monitor,Low,false,Low Severity Noise

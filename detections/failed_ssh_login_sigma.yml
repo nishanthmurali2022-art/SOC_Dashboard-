@@ -1,0 +1,27 @@
+title: Multiple Failed SSH Logins From Single Source
+id: 4e2e50fb-832b-4f1d-bf84-8c3f7a1e41a1
+status: test
+description: Detects repeated SSH failed password attempts from the same source IP, which may indicate brute-force activity.
+author: Nishanth
+date: 2026/05/22
+logsource:
+  product: linux
+  service: sshd
+detection:
+  selection:
+    process: sshd
+    message|contains: 'Failed password'
+  timeframe: 5m
+  condition: selection
+fields:
+  - src_ip
+  - user
+  - host
+  - message
+falsepositives:
+  - Users mistyping passwords repeatedly
+  - Security scanners or approved password audit activity
+level: medium
+tags:
+  - attack.credential_access
+  - attack.t1110

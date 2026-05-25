@@ -1,0 +1,14 @@
+source_ip,total_requests,not_found_count,sensitive_path_hits,detection_types,severity,sample_paths
+192.0.2.99,22,20,8,Web Recon Scanning;Sensitive Path Probing,Critical,/.env;/.git/config;/admin;/backup.zip;/config.php;/phpmyadmin;/server-status;/wp-admin
+203.0.113.88,18,18,0,Web Recon Scanning,High,None
+198.51.100.91,12,6,8,Sensitive Path Probing,High,/.env;/.git/config;/admin;/backup.zip;/config.php;/phpmyadmin;/server-status;/wp-admin
+10.0.0.44,2,1,0,Low Severity Noise,Low,None
+192.0.2.75,2,1,0,Low Severity Noise,Low,None
+198.51.100.30,2,1,0,Low Severity Noise,Low,None
+198.51.100.66,1,1,0,Low Severity Noise,Low,None
+203.0.113.120,2,1,0,Low Severity Noise,Low,None
+203.0.113.42,2,1,0,Low Severity Noise,Low,None
+203.0.113.77,2,1,0,Low Severity Noise,Low,None
+10.0.0.15,14,0,0,Low Severity Noise,Low,None
+192.168.1.25,14,0,0,Low Severity Noise,Low,None
+198.51.100.20,13,0,0,Low Severity Noise,Low,None

@@ -1,0 +1,22 @@
+title: Successful SSH Login After Failures
+id: 3498f773-3a4c-4604-8f35-success-after-fail
+status: test
+description: Detects an accepted SSH login after multiple failed attempts from the same source IP.
+logsource:
+  product: linux
+  service: sshd
+detection:
+  failures:
+    message|contains: 'Failed password'
+  success:
+    message|contains: 'Accepted password'
+  condition: failures followed_by success
+  timeframe: 10m
+fields:
+  - source_ip
+  - user
+  - host
+level: critical
+tags:
+  - attack.credential_access
+  - attack.t1110

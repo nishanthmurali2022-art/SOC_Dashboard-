@@ -1,0 +1,21 @@
+title: Base64 Decode Activity
+id: d65b1fb2-a92b-40d0-86be-base64-decode
+status: test
+description: Detects base64 decoding activity that may indicate command obfuscation.
+logsource:
+  category: process_creation
+detection:
+  selection:
+    command_line|contains:
+      - 'base64 -d'
+      - 'base64 --decode'
+      - 'certutil -decode'
+  condition: selection
+fields:
+  - host
+  - user
+  - command_line
+level: medium
+tags:
+  - attack.defense_evasion
+  - attack.t1140

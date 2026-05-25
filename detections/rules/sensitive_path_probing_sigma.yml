@@ -1,0 +1,26 @@
+title: Sensitive Path Probing
+id: ad94db10-0975-4989-91bd-sensitive-paths
+status: test
+description: Detects requests for sensitive web paths commonly probed by scanners.
+logsource:
+  category: webserver
+detection:
+  selection:
+    path:
+      - '/.env'
+      - '/admin'
+      - '/wp-admin'
+      - '/phpmyadmin'
+      - '/config.php'
+      - '/backup.zip'
+      - '/server-status'
+      - '/.git/config'
+  condition: selection
+fields:
+  - source_ip
+  - path
+  - status_code
+level: high
+tags:
+  - attack.reconnaissance
+  - attack.t1593

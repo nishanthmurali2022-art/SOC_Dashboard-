@@ -1,0 +1,6 @@
+indicator,type,confidence,source,description
+198.51.100.77,source_ip,High,Synthetic SOC Lab,Synthetic watchlist IP associated with credential access followed by execution
+192.0.2.99,source_ip,High,Synthetic SOC Lab,Synthetic scanner IP seen probing sensitive paths and nonexistent content
+198.51.100.91,source_ip,Medium,Synthetic SOC Lab,Synthetic indicator for repeated sensitive web path probing
+/dev/tcp/,evidence,High,Synthetic SOC Lab,Reverse shell style command pattern
+/.git/config,evidence,Medium,Synthetic SOC Lab,Sensitive Git metadata probing indicator
